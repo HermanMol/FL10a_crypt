@@ -3,9 +3,9 @@ prompt *I: ScriptBOF hmx_install_all.sql
 prompt ---------------------------------------------------------------------------------------------;
 @hmx_spoolstart hmx_install_all.sql
 
-@@..\..\package_specs\hmx_crypt.sql
+@@..\..\package_specs\hmx_crypto.sql
 
-@@..\..\package_bodies\hmx_crypt.sql
+@@..\..\package_bodies\hmx_crypto.sql
 
 @hmx_report_invalid_all
 
